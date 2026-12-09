@@ -1,141 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO Tags -->
-    <title>علیرضا محمدی دوست - برنامه‌نویس وب و خالق اسکریپت فروشگاه‌ساز Lenus</title>
-    <meta name="description" content="طراحی و توسعه وب‌سایت‌های مدرن با اسکریپت فروشگاه‌ساز اختصاصی Lenus. ارائه راهکارهای جامع تجارت الکترونیک توسط علیرضا محمدی دوست.">
-    <meta name="keywords" content="طراحی سایت, برنامه‌نویس وب, اسکریپت فروشگاه ساز, Lenus, علیرضا محمدی دوست, نمونه کار طراحی سایت, ساخت فروشگاه اینترنتی">
-    <meta name="author" content="علیرضا محمدی دوست">
-    <link rel="canonical" href="http://centerproject.ir">
-
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8ff">
+  <meta name="description" content="علیرضا محمدی‌دوست، توسعه‌دهنده وب و خالق فروشگاه‌ساز Lenus. طراحی و توسعه فروشگاه اینترنتی و سامانه‌های اختصاصی با PHP و Laravel.">
+  <meta property="og:title" content="علیرضا محمدی‌دوست | توسعه‌دهنده وب و خالق Lenus">
+  <meta property="og:description" content="توسعه فروشگاه‌های اینترنتی و سامانه‌های وب؛ آشنایی با خدمات، نمونه‌کارها و اسکریپت فروشگاه‌ساز Lenus.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://centerproject.ir/">
+  <title>علیرضا محمدی‌دوست | توسعه‌دهنده وب و خالق Lenus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#161a35;--muted:#68708b;--purple:#6748f5;--purple2:#8b72ff;--mint:#d8faed;--line:#e9eaf2;--paper:#fff;--bg:#f7f8ff;--shadow:0 28px 80px #28276817}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.85}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;gap:26px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:19px}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#8c70ff,#5638e8);display:grid;place-items:center;color:white;box-shadow:0 9px 22px #6748f54a;font-size:15px;direction:ltr}.nav{display:flex;align-items:center;gap:27px;color:#626a83;font-size:14px}.nav a:hover{color:var(--purple)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 21px;border-radius:14px;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--purple);color:white;box-shadow:0 12px 26px #6748f535}.btn-outline{border:1px solid var(--line);background:white}.menu-btn{display:none;border:0;background:white;padding:9px 11px;border-radius:11px;color:var(--ink);font-size:19px}
+    .hero{position:relative;overflow:hidden;padding:66px 0 92px;background:radial-gradient(ellipse at 12% 30%,#e6e2ff 0,transparent 36%),radial-gradient(ellipse at 88% 0,#e2f8f1 0,transparent 32%)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border:1px solid #e6e1ff;border-radius:999px;color:#6249dc;background:#fff9;font-size:13px;font-weight:700}.eyebrow i{width:7px;height:7px;background:#32c88a;border-radius:50%}h1{font-size:clamp(36px,5vw,58px);line-height:1.35;letter-spacing:-1.8px;margin:19px 0 5px;font-weight:900}.gradient{color:var(--purple)}.hero-role{color:#4f5874;font-size:17px;font-weight:700;margin:0 0 15px}.hero-copy>p{max-width:570px;color:var(--muted);font-size:16px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.social-inline{display:flex;align-items:center;gap:14px;margin-top:26px;color:#747b93;font-size:13px}.social-inline a{font-weight:700;color:var(--ink)}.social-inline a:hover{color:var(--purple)}
+    .visual{position:relative;min-height:440px;display:grid;place-items:center}.orb{position:absolute;width:380px;height:380px;border-radius:50%;background:linear-gradient(145deg,#e5dfff,#dff8ef)}.profile-card{z-index:1;width:min(100%,470px);background:#fff;border:1px solid #fff;border-radius:24px;box-shadow:0 35px 85px #372b7c26;padding:26px;transform:rotate(-2deg)}.profile-head{display:flex;align-items:center;gap:15px;padding-bottom:20px;border-bottom:1px solid var(--line)}.avatar{width:58px;height:58px;border-radius:19px;background:linear-gradient(145deg,#8c70ff,#5638e8);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:900}.profile-head strong{display:block;font-size:16px}.profile-head small{color:var(--muted)}.profile-label{font-size:12px;font-weight:800;margin:18px 0 9px}.stack{display:flex;flex-wrap:wrap;gap:7px}.stack span{font-size:11px;padding:5px 10px;background:#f0edff;color:#5e48d5;border-radius:8px}.work-preview{margin-top:18px;background:#f8f8fc;border:1px solid #eff0f5;border-radius:14px;padding:13px}.work-row{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e9eaf2;font-size:11px}.work-row:last-child{border:0}.work-row span:last-child{color:#7f8799}.floating{position:absolute;z-index:2;background:white;border:1px solid #f0eff8;border-radius:15px;box-shadow:var(--shadow);padding:12px 15px;font-size:12px;display:flex;align-items:center;gap:10px}.floating b{display:block;font-size:14px}.float-a{left:-4px;top:64px}.float-b{right:-4px;bottom:43px}.float-icon{width:34px;height:34px;border-radius:11px;background:var(--mint);display:grid;place-items:center;color:#149c69;font-weight:900}.float-b .float-icon{background:#f0edff;color:var(--purple)}
+    .strip{margin-top:-34px;position:relative;z-index:4}.strip-inner{background:white;border:1px solid #f0f0f5;border-radius:18px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);padding:22px}.strip-item{display:flex;align-items:center;justify-content:center;gap:12px;border-left:1px solid var(--line)}.strip-item:last-child{border:0}.strip-icon{font-size:21px;color:var(--purple)}.strip-item strong{display:block;font-size:13px}.strip-item small{font-size:11px;color:var(--muted)}
+    section.content-section{padding:88px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 40px}.kicker{color:var(--purple);font-size:13px;font-weight:800}.section-head h2{font-size:clamp(27px,3.7vw,39px);line-height:1.5;margin:7px 0 10px;letter-spacing:-.8px}.section-head p{margin:0;color:var(--muted)}.about{background:#fff}.split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-art{min-height:340px;border-radius:28px;background:linear-gradient(145deg,#e9e6ff,#e2fbf1);position:relative;display:grid;place-items:center;overflow:hidden}.about-art:before,.about-art:after{content:"";position:absolute;border:1px solid #fff9;border-radius:50%;width:280px;height:280px}.about-art:after{width:210px;height:210px}.about-monogram{position:relative;z-index:1;width:125px;height:125px;border-radius:38px;background:linear-gradient(145deg,#8c70ff,#5638e8);display:grid;place-items:center;color:#fff;font-size:43px;font-weight:900;box-shadow:0 25px 50px #6047d747;transform:rotate(-7deg)}.about-copy h2{font-size:34px;line-height:1.5;margin:8px 0 14px}.about-copy p{color:var(--muted);font-size:14px}.checks{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}.checks li{display:flex;gap:10px;align-items:flex-start;font-size:13px}.check{color:#1db77c;font-weight:900}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:white;border:1px solid var(--line);border-radius:19px;padding:24px;transition:.2s}.service:hover,.project:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.service-icon{width:48px;height:48px;border-radius:15px;background:#f0edff;color:#684cf0;display:grid;place-items:center;font-size:20px;font-weight:800}.service:nth-child(2) .service-icon{background:#e6fbf2;color:#20a574}.service:nth-child(3) .service-icon{background:#fff2e4;color:#e99c37}.service h3{font-size:16px;margin:16px 0 5px}.service p{color:var(--muted);font-size:13px;margin:0}.service a{display:inline-flex;margin-top:15px;color:var(--purple);font-size:12px;font-weight:800}
+    .portfolio{background:#fff}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.project{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s}.project-cover{height:140px;display:grid;place-items:center;color:#fff;font-size:25px;font-weight:900;letter-spacing:.3px;background:linear-gradient(135deg,#5239da,#8e78ff)}.project:nth-child(3n+2) .project-cover{background:linear-gradient(135deg,#118b75,#57ceb0)}.project:nth-child(3n) .project-cover{background:linear-gradient(135deg,#263c72,#6091d9)}.project:nth-child(4n) .project-cover{background:linear-gradient(135deg,#d1697c,#f2a37e)}.project:nth-child(5n) .project-cover{background:linear-gradient(135deg,#3f4d66,#8594ae)}.project-body{padding:16px}.project-type{font-size:10px;color:var(--purple);font-weight:800}.project h3{font-size:14px;margin:4px 0}.project p{font-size:12px;color:var(--muted);margin:0 0 11px;min-height:44px}.project-link{font-size:12px;color:var(--purple);font-weight:800}.project-link span{display:inline-block;transition:.2s}.project-link:hover span{transform:translateX(-3px)}
+    .lenus-band{padding:0 0 80px}.lenus-box{border-radius:26px;padding:39px 42px;display:flex;align-items:center;justify-content:space-between;gap:25px;color:white;background:radial-gradient(circle at 15% 20%,#987eff,transparent 30%),linear-gradient(120deg,#4e35d6,#7658ef);position:relative;overflow:hidden}.lenus-copy{max-width:690px}.lenus-copy .kicker{color:#d6ceff}.lenus-copy h2{font-size:27px;margin:5px 0}.lenus-copy p{margin:0;color:#e4dfff;font-size:14px}.lenus-box .btn{background:#fff;color:#573ce0;white-space:nowrap}
+    .contact{background:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.contact-copy h2{font-size:31px;margin:5px 0 10px}.contact-copy p{color:var(--muted);font-size:14px;max-width:480px}.contact-links{display:grid;gap:11px;margin-top:22px}.contact-link{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:#fff}.contact-link:hover{border-color:#c8bfff}.contact-icon{width:38px;height:38px;border-radius:12px;background:#f0edff;color:var(--purple);display:grid;place-items:center}.contact-link small{display:block;color:var(--muted);font-size:10px}.contact-link strong{font-size:13px;direction:ltr;display:block}.contact-note{padding:22px;border-radius:20px;background:var(--bg);border:1px solid var(--line)}.contact-note h3{font-size:16px;margin:0 0 8px}.contact-note p{font-size:13px;color:var(--muted);margin:0 0 17px}.socials{display:flex;gap:9px;flex-wrap:wrap}.socials a{border:1px solid var(--line);background:#fff;padding:8px 13px;border-radius:10px;font-size:12px;font-weight:700}.socials a:hover{color:var(--purple);border-color:#c8bfff}
+    .footer{padding:24px 0 32px;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.footer .brand{color:var(--ink);font-size:17px}.footer .brand-mark{width:35px;height:35px;border-radius:11px}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:var(--purple)}.mobile-cta{display:none}
+    @media(max-width:900px){.hero-grid{gap:20px}.nav{gap:16px}.strip-inner{grid-template-columns:repeat(2,1fr);gap:18px}.strip-item:nth-child(2){border:0}.split{gap:35px}.float-a{left:0}.float-b{right:0}}
+    @media(max-width:680px){.wrap{width:min(100% - 30px,540px)}.topbar{height:70px}.nav{display:none;position:absolute;z-index:9;top:62px;right:15px;left:15px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);align-items:stretch;gap:0}.nav.open{display:grid}.nav a{padding:10px;border-bottom:1px solid #f3f3f7}.nav a:last-child{border:0}.topbar>.btn{display:none}.menu-btn{display:block}.hero{padding:40px 0 64px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{text-align:center}.hero-copy>p{font-size:15px;margin-right:auto;margin-left:auto}.actions,.social-inline{justify-content:center}.visual{min-height:335px}.orb{width:300px;height:300px}.profile-card{width:94%;padding:17px;border-radius:19px}.float-a{top:9px;left:-1px}.float-b{bottom:17px;right:-1px}.strip-inner{padding:17px 9px;gap:15px 6px}.strip-item{justify-content:flex-start;padding:0 7px;gap:7px}.strip-item strong{font-size:11px}.strip-item small{font-size:9px}.strip-icon{font-size:17px}section.content-section{padding:67px 0}.section-head{margin-bottom:28px}.split{grid-template-columns:1fr}.about-art{min-height:270px;order:2}.about-copy h2{font-size:29px}.services{grid-template-columns:1fr 1fr;gap:11px}.service{padding:16px}.service h3{font-size:14px;margin-top:12px}.service p{font-size:11px}.service-icon{width:41px;height:41px}.projects{grid-template-columns:1fr 1fr;gap:11px}.project-cover{height:105px;font-size:20px}.project-body{padding:13px}.project h3{font-size:12px}.project p{font-size:11px;min-height:55px}.lenus-box{display:block;padding:30px 22px}.lenus-box .btn{margin-top:19px}.contact-grid{grid-template-columns:1fr}.footer-inner{justify-content:center;text-align:center}.footer-links{justify-content:center;width:100%}.mobile-cta{display:flex;position:fixed;z-index:7;bottom:12px;left:15px;right:15px;justify-content:center;box-shadow:0 8px 28px #6748f54c}.footer{padding-bottom:85px}}
+    @media(max-width:390px){.services,.projects{grid-template-columns:1fr}.visual{min-height:310px}.strip-item{gap:5px}.project-cover{height:120px}}
+  </style>
 </head>
 <body>
-
-<!-- Header -->
-<header>
-    <nav>
-        <a href="#" class="logo">علیرضا محمدی دوست</a>
-        <ul class="nav-links">
-            <li><a href="#hero">خانه</a></li>
-            <li><a href="#about">درباره من</a></li>
-            <li><a href="#services">خدمات</a></li>
-            <li><a href="#portfolio">نمونه کارها</a></li>
-            <li><a href="#contact">تماس با من</a></li>
-        </ul>
-        <div class="hamburger">
-            <i class="fas fa-bars"></i>
-        </div>
-    </nav>
+<header class="wrap topbar">
+  <a class="brand" href="#home" aria-label="علیرضا محمدی‌دوست، خانه"><span class="brand-mark">AM</span>علیرضا محمدی‌دوست</a>
+  <nav class="nav" id="nav" aria-label="منوی اصلی"><a href="#home">خانه</a><a href="#about">درباره من</a><a href="#services">خدمات</a><a href="#portfolio">نمونه‌کارها</a><a href="#contact">تماس</a></nav>
+  <a class="btn btn-primary" href="https://lenus.ir/">آشنایی با Lenus <span>←</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو" aria-expanded="false">☰</button>
 </header>
-
 <main>
-    <!-- Hero Section -->
-    <section id="hero">
-        <div class="hero-content">
-            <h1>سلام، من <span class="highlight">علیرضا محمدی دوست</span> هستم</h1>
-            <p class="subtitle">برنامه‌نویس وب | خالق اسکریپت فروشگاه‌ساز <span class="highlight">Lenus</span></p>
-            <a href="#services" class="cta-button">آشنایی با خدمات من</a>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <h2>درباره من</h2>
-            <div class="about-content">
-                <img src="https://avatars.githubusercontent.com/u/26402782?v=4" alt="تصویر علیرضا محمدی دوست" class="profile-pic">
-                <p>
-                    من یک توسعه‌دهنده وب با انگیزه و خلاق هستم که به ساخت تجربه‌های کاربری زیبا و بهینه علاقه‌مندم. با تمرکز بر تکنولوژی‌های روز، وب‌سایت‌هایی طراحی می‌کنم که نه تنها ظاهری جذاب دارند، بلکه عملکردی سریع و واکنش‌گرا بر روی تمام دستگاه‌ها ارائه می‌دهند.
-                    <br><br>
-                    علاوه بر طراحی سایت‌های اختصاصی، من خالق اسکریپت فروشگاه‌ساز [Lenus] هستم؛ یک راهکار جامع و قدرتمند برای کسب‌وکارهایی که می‌خواهند به سرعت وارد دنیای تجارت الکترونیک شوند.
-                    <br>
-                    برای دیدن رزومه کامل من به وب‌سایت شخصی‌ام مراجعه کنید:
-                    <a href="https://alirezamohammadidoost.ir" target="_blank" class="resume-link">alirezamohammadidoost.ir</a>
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services">
-        <div class="container">
-            <h2>خدمات من</h2>
-            <div class="services-grid">
-                <!-- Service 1: Lenus Script -->
-                <div class="service-card">
-                    <i class="fas fa-shopping-cart"></i>
-                    <h3>اسکریپت فروشگاه‌ساز Lenus</h3>
-                    <p>یک راهکار کامل و آماده برای راه‌اندازی فروشگاه اینترنتی شما. این اسکریپت با امکانات پیشرفته، پنل مدیریت قدرتمند و طراحی کاربرپسند، به شما کمک می‌کند تا کسب‌وکار آنلاین خود را به راحتی مدیریت کنید.</p>
-                </div>
-                <!-- Service 2: Custom Web Design -->
-                <div class="service-card">
-                    <i class="fas fa-code"></i>
-                    <h3>طراحی و توسعه اختصاصی</h3>
-                    <p>طراحی وب‌سایت‌های منحصر به فرد از صفر تا صد، متناسب با نیازها و هویت برند شما. از سایت‌های شرکتی و شخصی گرفته تا پلتفرم‌های پیچیده، ایده شما را به واقعیت تبدیل می‌کنم.</p>
-                </div>
-                <!-- Service 3: SEO -->
-                <div class="service-card">
-                    <i class="fas fa-chart-line"></i>
-                    <h3>سئو و بهینه‌سازی</h3>
-                    <p>بهینه‌سازی وب‌سایت شما برای موتورهای جستجو (SEO) جهت افزایش بازدید و رتبه در نتایج گوگل. با رعایت اصول سئو، به دیده شدن کسب‌وکار شما کمک می‌کنم.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio">
-        <div class="container">
-            <h2>پروژه‌های من</h2>
-            <div class="portfolio-grid">
-                <!-- Project Items here... -->
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه فروشگاه اینترنتی بارش مارکت"><div class="overlay"><h3>فروشگاه اینترنتی بارش مارکت</h3><a href="https://bareshmarket.ir" target="_blank">مشاهده سایت</a></div></div>
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه دیجی بارش"><div class="overlay"><h3>فروشگاه اینترنتی دیجی بارش</h3><a href="https://digibaresh.ir" target="_blank">مشاهده سایت</a></div></div>
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه دیجی تجارت"><div class="overlay"><h3>فروشگاه اینترنتی دیجی تجارت</h3><a href="https://digitejarat.shop" target="_blank">مشاهده سایت</a></div></div>
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه مهران بیوتی"><div class="overlay"><h3>فروشگاه لوازم آرایشی مهران بیوتی</h3><a href="http://mehranbeauty.com" target="_blank">مشاهده سایت</a></div></div>
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه داروخانه آنلاین دارومهر"><div class="overlay"><h3>داروخانه آنلاین دارومهر</h3><a href="https://daroomehr.com" target="_blank">مشاهده سایت</a></div></div>
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه تعاونی توسعه و عمران مرودشت"><div class="overlay"><h3>تعاونی توسعه و عمران مرودشت</h3><a href="https://ttomarvdasht.ir" target="_blank">مشاهده سایت</a></div></div>
-                <div class="portfolio-item"><img src="placeholder.png" alt="پروژه هئیت کوهنوردی مرودشت"><div class="overlay"><h3>هئیت کوهنوردی مرودشت</h3><a href="https://marvmount.ir" target="_blank">مشاهده سایت</a></div></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="container">
-            <h2>تماس با من</h2>
-            <p>آماده همکاری در پروژه‌های جدید و ارائه مشاوره در زمینه راه‌اندازی فروشگاه اینترنتی با اسکریپت Lenus هستم.</p>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-phone"></i>
-                    <a href="tel:09369446711">09369446711</a>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:alireza.mohammadi.1990@gmail.com">alireza.mohammadi.1990@gmail.com</a>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div class="hero-copy"><span class="eyebrow"><i></i> توسعه‌دهنده وب و سازنده محصول</span><h1>سلام، من<br><span class="gradient">علیرضا محمدی‌دوست</span> هستم</h1><p class="hero-role">توسعه‌دهنده وب | خالق فروشگاه‌ساز Lenus</p><p>به کسب‌وکارها کمک می‌کنم فروشگاه اینترنتی یا سامانهٔ وب متناسب با نیازشان راه‌اندازی و توسعه دهند. تمرکز من PHP و Laravel است؛ از فروشگاه و مارکت‌پلیس تا سامانه‌های خدماتی و سازمانی.</p><div class="actions"><a class="btn btn-primary" href="#portfolio">دیدن نمونه‌کارها <span>←</span></a><a class="btn btn-outline" href="https://alirezamohammadidoost.ir/">رزومه و سوابق من</a></div><div class="social-inline"><span>پروفایل‌ها:</span><a href="https://github.com/IAliReza" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.instagram.com/alireza____.69" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+    <div class="visual" aria-label="نمایی از مهارت‌ها و پروژه‌های علیرضا"><div class="orb"></div><div class="profile-card"><div class="profile-head"><div class="avatar">ع‌م</div><div><strong>علیرضا محمدی‌دوست</strong><small>توسعه وب و راهکارهای فروش آنلاین</small></div></div><div class="profile-label">فناوری‌ها و ابزارها</div><div class="stack"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>JavaScript</span><span>REST API</span><span>Linux</span></div><div class="work-preview"><div class="profile-label" style="margin:0 0 5px">زمینه‌های کاری</div><div class="work-row"><span>فروشگاه اینترنتی و مارکت‌پلیس</span><span>تجارت آنلاین</span></div><div class="work-row"><span>سامانه‌های اختصاصی وب</span><span>نرم‌افزار</span></div><div class="work-row"><span>فروشگاه‌ساز Lenus</span><span>محصول</span></div></div></div><div class="floating float-a"><span class="float-icon">✓</span><span><b>توسعه متناسب با نیاز</b>راهکارهای وب کسب‌وکار</span></div><div class="floating float-b"><span class="float-icon">{ }</span><span><b>PHP · Laravel</b>فناوری‌های اصلی</span></div></div>
+  </div></section>
+  <div class="wrap strip"><div class="strip-inner"><div class="strip-item"><span class="strip-icon">▦</span><div><strong>فروشگاه اینترنتی</strong><small>راه‌اندازی و توسعه فروش</small></div></div><div class="strip-item"><span class="strip-icon">⌘</span><div><strong>سامانه اختصاصی</strong><small>متناسب با فرایند کسب‌وکار</small></div></div><div class="strip-item"><span class="strip-icon">◈</span><div><strong>محصول Lenus</strong><small>فروشگاه‌ساز فارسی</small></div></div><div class="strip-item"><span class="strip-icon">↗</span><div><strong>همکاری مستقیم</strong><small>گفت‌وگو درباره پروژه شما</small></div></div></div></div>
+  <section class="content-section about" id="about"><div class="wrap split"><div class="about-art"><div class="about-monogram">ع‌م</div></div><div class="about-copy"><span class="kicker">درباره من</span><h2>وب‌سایتی می‌سازم که به کار واقعی کسب‌وکار شما بیاید</h2><p>من توسعه‌دهندهٔ وب با تمرکز بر PHP و Laravel هستم. تجربهٔ کاری‌ام شامل فروشگاه‌های اینترنتی، مارکت‌پلیس، وب‌سایت خبری، سامانهٔ خدمات سهام‌داری و پروژه‌های اختصاصی وب است. در هر همکاری، هدف این است که راهکار نهایی با نیاز و فرایند واقعی کسب‌وکار هم‌خوان باشد.</p><p>در کنار توسعهٔ پروژه‌های سفارشی، خالق <strong>Lenus</strong> هستم؛ اسکریپت فروشگاه‌سازی فارسی برای مدیریت محصول، سبد خرید، سفارش‌ها و پرداخت آنلاین.</p><ul class="checks"><li><span class="check">✓</span>توسعه وب‌سایت و سامانه با PHP و Laravel</li><li><span class="check">✓</span>تجربه در پروژه‌های فروشگاهی و خدماتی</li><li><span class="check">✓</span>تمرکز بر نیاز واقعی و مسیر کاری مشتری</li></ul><a class="btn btn-outline" href="https://alirezamohammadidoost.ir/">مشاهده رزومه کامل <span>←</span></a></div></div></section>
+  <section class="content-section" id="services"><div class="wrap"><div class="section-head"><span class="kicker">خدمات</span><h2>در چه زمینه‌هایی می‌توانیم همکاری کنیم؟</h2><p>از راه‌اندازی فروشگاه تا توسعه قابلیت‌های اختصاصی، هر پروژه با توجه به نیاز و هدف کسب‌وکار پیش می‌رود.</p></div><div class="services">
+    <article class="service"><div class="service-icon">▣</div><h3>فروشگاه‌ساز Lenus</h3><p>راهکاری برای راه‌اندازی فروشگاه اینترنتی با مدیریت محصول، سفارش و امکانات موردنیاز فروش آنلاین.</p><a href="https://lenus.ir/">بیشتر درباره Lenus <span>←</span></a></article>
+    <article class="service"><div class="service-icon">⌘</div><h3>طراحی و توسعه اختصاصی</h3><p>توسعه وب‌سایت‌ها و سامانه‌های اختصاصی متناسب با نیاز، فرایند و هویت کسب‌وکار شما.</p><a href="#contact">گفت‌وگو درباره پروژه <span>←</span></a></article>
+    <article class="service"><div class="service-icon">↗</div><h3>بهینه‌سازی فنی و سئوی پایه</h3><p>بررسی ساختار وب‌سایت و اجرای بهبودهای فنی و محتوایی متناسب با وضعیت فعلی سایت و هدف کسب‌وکار، با تمرکز بر دسترسی‌پذیری، ساختار صفحات و آمادگی برای موتورهای جست‌وجو.</p><a href="#contact">درخواست مشاوره <span>←</span></a></article>
+  </div></div></section>
+  <section class="content-section portfolio" id="portfolio"><div class="wrap"><div class="section-head"><span class="kicker">نمونه‌کارها</span><h2>پروژه‌هایی که در آن‌ها مشارکت داشته‌ام</h2><p>نمونه‌ای از فروشگاه‌ها، سامانه‌ها و وب‌سایت‌های توسعه‌یافته.</p></div><div class="projects">
+    <article class="project"><div class="project-cover">BARESH MARKET</div><div class="project-body"><span class="project-type">فروشگاه اینترنتی</span><h3>فروشگاه اینترنتی بارش‌مارکت</h3><p>طراحی و پیاده‌سازی فروشگاه اینترنتی بارش‌مارکت با امکانات فروشگاهی.</p><a class="project-link" href="https://bareshmarket.ir" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+    <article class="project"><div class="project-cover">DIGI BARESH</div><div class="project-body"><span class="project-type">فروشگاه اینترنتی</span><h3>فروشگاه اینترنتی دیجی بارش</h3><p>وب‌سایت فروشگاهی دیجی بارش؛ از پروژه‌های حوزهٔ تجارت آنلاین.</p><a class="project-link" href="https://digibaresh.ir" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+    <article class="project"><div class="project-cover">DIGI TEJARAT</div><div class="project-body"><span class="project-type">فروشگاه اینترنتی</span><h3>فروشگاه اینترنتی دیجی تجارت</h3><p>فروشگاه اینترنتی دیجی تجارت؛ نمونه‌ای از پروژه‌های فروش آنلاین.</p><a class="project-link" href="https://digitejarat.shop" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+    <article class="project"><div class="project-cover">MEHRAN BEAUTY</div><div class="project-body"><span class="project-type">فروشگاه زیبایی</span><h3>فروشگاه مهران بیوتی</h3><p>طراحی و توسعهٔ فروشگاه اینترنتی مهران‌بیوتی در حوزهٔ محصولات آرایشی و زیبایی.</p><a class="project-link" href="http://mehranbeauty.com" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+    <article class="project"><div class="project-cover">DAROO MEHR</div><div class="project-body"><span class="project-type">داروخانه آنلاین</span><h3>داروخانه آنلاین دارومهر</h3><p>وب‌سایت داروخانه آنلاین دارومهر در حوزهٔ فروش اینترنتی محصولات داروخانه‌ای.</p><a class="project-link" href="https://daroomehr.com" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+    <article class="project"><div class="project-cover">TTOM</div><div class="project-body"><span class="project-type">سامانه خدمات سهام‌داری</span><h3>تعاونی توسعه و عمران مرودشت</h3><p>سامانهٔ خبری و خدمات سهام‌داری تعاونی توسعه و عمران شهرستان مرودشت.</p><a class="project-link" href="https://ttomarvdasht.ir" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+    <article class="project"><div class="project-cover">MARVDASHT MOUNTAIN</div><div class="project-body"><span class="project-type">وب‌سایت سازمانی</span><h3>هیئت کوهنوردی مرودشت</h3><p>وب‌سایت معرفی و اطلاع‌رسانی هیئت کوهنوردی مرودشت.</p><a class="project-link" href="https://marvmount.ir" target="_blank" rel="noopener noreferrer">مشاهده وب‌سایت <span>←</span></a></div></article>
+  </div></div></section>
+  <section class="lenus-band"><div class="wrap"><div class="lenus-box"><div class="lenus-copy"><span class="kicker">محصول من</span><h2>برای راه‌اندازی فروشگاه آنلاین، Lenus را ببینید</h2><p>با امکانات اسکریپت فروشگاه‌ساز آشنا شوید و ببینید آیا برای نیاز کسب‌وکار شما مناسب است.</p></div><a class="btn" href="https://lenus.ir/">رفتن به وب‌سایت Lenus <span>←</span></a></div></div></section>
+  <section class="content-section contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><span class="kicker">تماس با من</span><h2>درباره پروژه‌تان صحبت کنیم؟</h2><p>اگر برای کسب‌وکارتان به فروشگاه اینترنتی یا سامانهٔ وب نیاز دارید، خلاصه‌ای از پروژه و نیازتان را از طریق تلفن یا ایمیل بفرستید. برای آشنایی با فروشگاه‌ساز Lenus هم می‌توانید صفحهٔ محصول را ببینید.</p><div class="contact-links"><a class="contact-link" href="tel:+989369446711"><span class="contact-icon">☎</span><span><small>تلفن همراه</small><strong>۰۹۳۶۹۴۴۶۷۱۱</strong></span></a><a class="contact-link" href="mailto:alireza.mohammadi.1990@gmail.com"><span class="contact-icon">✉</span><span><small>ایمیل</small><strong>alireza.mohammadi.1990@gmail.com</strong></span></a></div></div><aside class="contact-note"><h3>پروفایل‌ها و رزومه</h3><p>برای دیدن سوابق حرفه‌ای و فعالیت‌هایم در فضای آنلاین، از پیوندهای زیر استفاده کنید.</p><div class="socials"><a href="https://alirezamohammadidoost.ir/">رزومه کامل</a><a href="https://github.com/IAliReza" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.instagram.com/alireza____.69" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://lenus.ir/">Lenus</a></div></aside></div></section>
 </main>
-
-<!-- Footer -->
-<footer>
-    <p>&copy; 1403 - تمامی حقوق برای علیرضا محمدی دوست محفوظ است.</p>
-</footer>
-
-<!-- Custom JS -->
-<script src="script.js"></script>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">AM</span>علیرضا محمدی‌دوست</a><span>© <span id="year">۲۰۲۶</span> همه حقوق محفوظ است.</span><div class="footer-links"><a href="#services">خدمات</a><a href="#portfolio">نمونه‌کارها</a><a href="#contact">تماس</a></div></div></footer>
+<a class="btn btn-primary mobile-cta" href="https://lenus.ir/">مشاهده فروشگاه‌ساز Lenus <span>←</span></a>
+<script>
+  document.getElementById('year').textContent=new Intl.NumberFormat('fa-IR').format(new Date().getFullYear());
+  const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+</script>
 </body>
 </html>
+
+
+
